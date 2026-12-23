@@ -1,5 +1,12 @@
 com\example\SpringJPA\repository\LocationRepo.class
+com\example\SpringJPA\dto\LocationDto.class
+com\example\SpringJPA\dto\WeatherDto.class
+com\example\SpringJPA\controller\ApiExceptionHandler$ApiError.class
+com\example\SpringJPA\controller\ApiExceptionHandler.class
 com\example\SpringJPA\model\Location.class
+com\example\SpringJPA\config\DataLoader.class
+com\example\SpringJPA\controller\WeatherController.class
 com\example\SpringJPA\model\WeatherData.class
+com\example\SpringJPA\config\AccessLogFilter.class
 com\example\SpringJPA\repository\WeatherRepo.class
 com\example\SpringJPA\SpringJpaApplication.class

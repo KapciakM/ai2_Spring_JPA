@@ -1,0 +1,58 @@
+2026-12-23T16:57:01.691+01:00  INFO 15552 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Starting SpringJpaApplication using Java 21.0.13.1 with PID 15552 (C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\target\classes started by ziomb in C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA)
+2026-12-23T16:57:01.698+01:00  INFO 15552 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T16:57:03.452+01:00  INFO 15552 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T16:57:03.580+01:00  INFO 15552 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 111 ms. Found 2 JPA repository interfaces.
+2026-12-23T16:57:04.576+01:00  INFO 15552 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T16:57:04.628+01:00  INFO 15552 --- [SpringJPA] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T16:57:04.629+01:00  INFO 15552 --- [SpringJPA] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T16:57:04.962+01:00  INFO 15552 --- [SpringJPA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3024 ms
+2026-12-23T16:57:05.380+01:00  INFO 15552 --- [SpringJPA] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T16:57:05.537+01:00  INFO 15552 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T16:57:06.605+01:00  INFO 15552 --- [SpringJPA] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T16:57:06.698+01:00  INFO 15552 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T16:57:07.260+01:00  INFO 15552 --- [SpringJPA] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/testdb user=MYUSER
+2026-12-23T16:57:07.266+01:00  INFO 15552 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T16:57:07.423+01:00  INFO 15552 --- [SpringJPA] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./db/testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T16:57:11.327+01:00  INFO 15552 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T16:57:11.551+01:00  INFO 15552 --- [SpringJPA] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T16:57:11.845+01:00  INFO 15552 --- [SpringJPA] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T16:57:12.687+01:00  WARN 15552 --- [SpringJPA] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-23T16:57:13.739+01:00  INFO 15552 --- [SpringJPA] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./db/testdb'
+2026-12-23T16:57:13.884+01:00  INFO 15552 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-23T16:57:13.894+01:00  INFO 15552 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Started SpringJpaApplication in 13.272 seconds (process running for 14.183)
+2026-12-23T16:58:25.381+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-23T16:58:25.381+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-23T16:58:25.388+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-23T16:58:25.689+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T16:58:26.091+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (683 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:58:26.412+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /favicon.ico -> 404 (109 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:58:40.309+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-3] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=1
+2026-12-23T16:58:40.344+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-3] c.e.S.controller.ApiExceptionHandler     : Błąd 404: Nie ma lokalizacji o id 1
+2026-12-23T16:58:40.361+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations/1/weather -> 404 (72 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:58:51.410+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-4] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=0
+2026-12-23T16:58:51.418+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-4] c.e.S.controller.ApiExceptionHandler     : Błąd 404: Nie ma lokalizacji o id 0
+2026-12-23T16:58:51.425+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-4] ACCESS                                   : GET /api/locations/0/weather -> 404 (20 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:58:56.884+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-5] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=2
+2026-12-23T16:58:56.896+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-5] c.e.S.controller.ApiExceptionHandler     : Błąd 404: Nie ma lokalizacji o id 2
+2026-12-23T16:58:56.905+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-5] ACCESS                                   : GET /api/locations/2/weather -> 404 (25 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:59:11.333+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-6] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=999
+2026-12-23T16:59:11.347+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-6] c.e.S.controller.ApiExceptionHandler     : Błąd 404: Nie ma lokalizacji o id 999
+2026-12-23T16:59:11.357+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /api/locations/999/weather -> 404 (25 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:59:40.301+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-9] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T16:59:40.304+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /api/locations -> 200 (7 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T16:59:57.739+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-10] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=5
+2026-12-23T16:59:58.014+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-10] c.e.S.controller.WeatherController       : Dane pogodowe: Szczecin -> 6.1 °C, 74.0%
+2026-12-23T16:59:58.021+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations/5/weather -> 200 (289 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T17:00:12.028+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.ApiExceptionHandler     : Błędny parametr 'id': lol
+2026-12-23T17:00:12.033+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations/lol/weather -> 400 (15 ms) ip=0:0:0:0:0:0:0:1 origin=null
