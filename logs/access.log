@@ -56,3 +56,174 @@
 2026-12-23T16:59:58.021+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations/5/weather -> 200 (289 ms) ip=0:0:0:0:0:0:0:1 origin=null
 2026-12-23T17:00:12.028+01:00  WARN 15552 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.ApiExceptionHandler     : Błędny parametr 'id': lol
 2026-12-23T17:00:12.033+01:00  INFO 15552 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations/lol/weather -> 400 (15 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T17:47:41.043+01:00  INFO 29440 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Starting SpringJpaApplication using Java 21.0.13.1 with PID 29440 (C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\target\classes started by ziomb in C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA)
+2026-12-23T17:47:41.064+01:00  INFO 29440 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T17:47:43.123+01:00  INFO 29440 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T17:47:43.233+01:00  INFO 29440 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 2 JPA repository interfaces.
+2026-12-23T17:47:44.119+01:00  INFO 29440 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T17:47:44.154+01:00  INFO 29440 --- [SpringJPA] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T17:47:44.155+01:00  INFO 29440 --- [SpringJPA] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T17:47:44.299+01:00  INFO 29440 --- [SpringJPA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2868 ms
+2026-12-23T17:47:44.656+01:00  INFO 29440 --- [SpringJPA] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T17:47:44.815+01:00  INFO 29440 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T17:47:45.799+01:00  INFO 29440 --- [SpringJPA] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T17:47:45.876+01:00  INFO 29440 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T17:47:46.349+01:00  INFO 29440 --- [SpringJPA] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/testdb user=MYUSER
+2026-12-23T17:47:46.353+01:00  INFO 29440 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T17:47:46.562+01:00  INFO 29440 --- [SpringJPA] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./db/testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T17:47:48.477+01:00  INFO 29440 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T17:47:48.617+01:00  INFO 29440 --- [SpringJPA] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T17:47:48.774+01:00  INFO 29440 --- [SpringJPA] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T17:47:49.412+01:00  WARN 29440 --- [SpringJPA] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-23T17:47:50.332+01:00  INFO 29440 --- [SpringJPA] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./db/testdb'
+2026-12-23T17:47:50.448+01:00  INFO 29440 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-23T17:47:50.459+01:00  INFO 29440 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Started SpringJpaApplication in 11.597 seconds (process running for 12.687)
+2026-12-23T17:49:03.878+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-23T17:49:03.879+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-23T17:49:03.882+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-23T17:49:04.046+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T17:49:04.175+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (282 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:00:52.565+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:00:52.642+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /api/locations -> 200 (173 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:00:58.496+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=5
+2026-12-23T18:00:58.756+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] c.e.S.controller.WeatherController       : Dane pogodowe: Szczecin -> 6.1 °C, 74.0%
+2026-12-23T18:00:58.770+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /api/locations/5/weather -> 200 (293 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:01:02.575+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:01:02.577+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /api/locations -> 200 (18 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:01:09.132+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=6
+2026-12-23T18:01:09.143+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] c.e.S.controller.WeatherController       : Dane pogodowe: Warszawa -> 5.7 °C, 69.0%
+2026-12-23T18:01:09.145+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /api/locations/6/weather -> 200 (14 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:01:13.409+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:01:13.412+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations -> 200 (30 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:01:16.631+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=6
+2026-12-23T18:01:16.638+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.WeatherController       : Dane pogodowe: Warszawa -> 5.7 °C, 69.0%
+2026-12-23T18:01:16.639+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations/6/weather -> 200 (17 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:01:23.259+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=6
+2026-12-23T18:01:23.266+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] c.e.S.controller.WeatherController       : Dane pogodowe: Warszawa -> 5.7 °C, 69.0%
+2026-12-23T18:01:23.271+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations/6/weather -> 200 (15 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:01:33.315+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:01:33.317+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /api/locations -> 200 (24 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:06:36.581+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:06:36.722+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /api/locations -> 200 (346 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:06:58.076+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /h2-console -> 302 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:06:58.234+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /h2-console/ -> 200 (97 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:06:58.353+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /h2-console/stylesheet.css -> 200 (43 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:06:58.704+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /h2-console/login.jsp?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (12 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:06:58.888+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /h2-console/background.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.584+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : POST /h2-console/login.do?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (22 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:8080
+2026-12-23T18:07:03.744+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-5] ACCESS                                   : GET /h2-console/header.jsp?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (13 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.746+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /h2-console/help.jsp?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (11 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.750+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /h2-console/query.jsp?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (18 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.849+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /h2-console/icon_disconnect.gif -> 200 (45 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.851+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /h2-console/icon_line.gif -> 200 (49 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.894+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-5] ACCESS                                   : GET /h2-console/icon_refresh.gif -> 200 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:03.945+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /h2-console/icon_rollback.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.066+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /h2-console/icon_run_selected.gif -> 200 (40 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.066+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /h2-console/icon_run.gif -> 200 (53 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.036+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /h2-console/icon_help.gif -> 200 (15 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.051+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /h2-console/icon_commit.gif -> 200 (41 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.066+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /h2-console/icon_history.gif -> 200 (45 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.181+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /h2-console/icon_stop.gif -> 200 (3 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.355+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-4] ACCESS                                   : GET /h2-console/tables.do?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (624 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.387+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /h2-console/tree.js -> 200 (6 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.420+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /h2-console/tree_column.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.419+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /h2-console/tree_plus.gif -> 200 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.420+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-5] ACCESS                                   : GET /h2-console/tree_minus.gif -> 200 (2 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.420+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /h2-console/tree_database.gif -> 200 (2 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.421+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /h2-console/tree_table.gif -> 200 (3 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.421+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /h2-console/tree_empty.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.449+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /h2-console/tree_info.gif -> 200 (5 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.446+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /h2-console/tree_folder.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.453+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-4] ACCESS                                   : GET /h2-console/tree_users.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.479+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /h2-console/tree_index_az.gif -> 200 (10 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.480+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /h2-console/tree_type.gif -> 200 (16 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.502+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /h2-console/tree_index.gif -> 200 (1 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.537+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-6] ACCESS                                   : GET /h2-console/tree_user.gif -> 200 (16 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:04.538+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-5] ACCESS                                   : GET /h2-console/tree_view.gif -> 200 (21 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:25.707+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : POST /h2-console/query.do?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (23 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:8080
+2026-12-23T18:07:25.759+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /h2-console/stylesheet.css -> 304 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:25.776+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /h2-console/table.js -> 200 (18 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:36.922+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : POST /h2-console/query.do?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (8 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:8080
+2026-12-23T18:07:36.955+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-4] ACCESS                                   : GET /h2-console/stylesheet.css -> 304 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:07:36.957+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /h2-console/table.js -> 304 (2 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:08:13.204+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : POST /h2-console/query.do?jsessionid=31e1b01a7de4b33d0507f459a67893b6 -> 200 (7 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:8080
+2026-12-23T18:08:13.251+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /h2-console/table.js -> 304 (2 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:08:13.249+01:00  INFO 29440 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /h2-console/stylesheet.css -> 304 (0 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:08:27.892+01:00  INFO 29440 --- [SpringJPA] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23T18:08:27.925+01:00  INFO 29440 --- [SpringJPA] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-23T18:08:27.930+01:00  INFO 29440 --- [SpringJPA] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T18:08:27.934+01:00  INFO 29440 --- [SpringJPA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T18:08:27.937+01:00  INFO 29440 --- [SpringJPA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-23T18:09:11.581+01:00  INFO 30044 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Starting SpringJpaApplication using Java 21.0.13.1 with PID 30044 (C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\target\classes started by ziomb in C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA)
+2026-12-23T18:09:11.595+01:00  INFO 30044 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T18:09:15.849+01:00  INFO 30044 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T18:09:16.017+01:00  INFO 30044 --- [SpringJPA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 147 ms. Found 2 JPA repository interfaces.
+2026-12-23T18:09:16.868+01:00  INFO 30044 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T18:09:16.904+01:00  INFO 30044 --- [SpringJPA] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T18:09:16.905+01:00  INFO 30044 --- [SpringJPA] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T18:09:17.047+01:00  INFO 30044 --- [SpringJPA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5292 ms
+2026-12-23T18:09:17.440+01:00  INFO 30044 --- [SpringJPA] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T18:09:17.591+01:00  INFO 30044 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T18:09:18.584+01:00  INFO 30044 --- [SpringJPA] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T18:09:18.667+01:00  INFO 30044 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T18:09:19.106+01:00  INFO 30044 --- [SpringJPA] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/testdb user=MYUSER
+2026-12-23T18:09:19.109+01:00  INFO 30044 --- [SpringJPA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T18:09:19.271+01:00  INFO 30044 --- [SpringJPA] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./db/testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T18:09:21.199+01:00  INFO 30044 --- [SpringJPA] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T18:09:21.352+01:00  INFO 30044 --- [SpringJPA] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T18:09:21.490+01:00  INFO 30044 --- [SpringJPA] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T18:09:22.128+01:00  WARN 30044 --- [SpringJPA] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-23T18:09:22.958+01:00  INFO 30044 --- [SpringJPA] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./db/testdb'
+2026-12-23T18:09:23.084+01:00  INFO 30044 --- [SpringJPA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-23T18:09:23.095+01:00  INFO 30044 --- [SpringJPA] [main] c.e.SpringJPA.SpringJpaApplication       : Started SpringJpaApplication in 12.632 seconds (process running for 13.41)
+2026-12-23T18:09:48.163+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-23T18:09:48.163+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-23T18:09:48.167+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-23T18:09:48.352+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-1] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:09:48.472+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (295 ms) ip=0:0:0:0:0:0:0:1 origin=null
+2026-12-23T18:09:52.372+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-2] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=7
+2026-12-23T18:09:52.401+01:00  WARN 30044 --- [SpringJPA] [http-nio-8080-exec-2] c.e.S.controller.ApiExceptionHandler     : Błąd 404: Nie ma lokalizacji o id 7
+2026-12-23T18:09:52.418+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-2] ACCESS                                   : GET /api/locations/7/weather -> 404 (88 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:09:54.306+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-4] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:09:54.309+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-4] ACCESS                                   : GET /api/locations -> 200 (17 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:10:17.837+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-3] c.e.S.controller.WeatherController       : Lista lokalizacji: zwracam 3 pozycji
+2026-12-23T18:10:18.240+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations -> 200 (546 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:10:52.418+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-7] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=1
+2026-12-23T18:10:52.573+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-7] c.e.S.controller.WeatherController       : Dane pogodowe: Szczecin -> 18.0 °C, 72.0%
+2026-12-23T18:10:52.579+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-7] ACCESS                                   : GET /api/locations/1/weather -> 200 (174 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:11:14.100+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-8] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=1
+2026-12-23T18:11:14.259+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-8] c.e.S.controller.WeatherController       : Dane pogodowe: Szczecin -> 18.0 °C, 72.0%
+2026-12-23T18:11:14.356+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-8] ACCESS                                   : GET /api/locations/1/weather -> 200 (258 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:11:39.097+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-10] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=2
+2026-12-23T18:11:39.268+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-10] c.e.S.controller.WeatherController       : Dane pogodowe: Warszawa -> 21.0 °C, 55.0%
+2026-12-23T18:11:39.290+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations/2/weather -> 200 (286 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:11:55.076+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-9] c.e.S.controller.WeatherController       : Dane pogodowe: żądanie dla lokalizacji id=2
+2026-12-23T18:11:55.425+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-9] c.e.S.controller.WeatherController       : Dane pogodowe: Warszawa -> 21.0 °C, 55.0%
+2026-12-23T18:11:55.516+01:00  INFO 30044 --- [SpringJPA] [http-nio-8080-exec-9] ACCESS                                   : GET /api/locations/2/weather -> 200 (661 ms) ip=0:0:0:0:0:0:0:1 origin=http://localhost:4200
+2026-12-23T18:15:49.729+01:00  INFO 30044 --- [SpringJPA] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23T18:15:49.747+01:00  INFO 30044 --- [SpringJPA] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-23T18:15:49.761+01:00  INFO 30044 --- [SpringJPA] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T18:15:49.805+01:00  INFO 30044 --- [SpringJPA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T18:15:49.810+01:00  INFO 30044 --- [SpringJPA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

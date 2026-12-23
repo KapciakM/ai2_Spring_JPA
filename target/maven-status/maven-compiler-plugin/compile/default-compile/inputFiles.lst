@@ -1,5 +1,11 @@
-C:\Users\ziomb\Desktop\Studia\AplikacjeInternetowe2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\model\Location.java
-C:\Users\ziomb\Desktop\Studia\AplikacjeInternetowe2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\model\WeatherData.java
-C:\Users\ziomb\Desktop\Studia\AplikacjeInternetowe2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\repository\LocationRepo.java
-C:\Users\ziomb\Desktop\Studia\AplikacjeInternetowe2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\repository\WeatherRepo.java
-C:\Users\ziomb\Desktop\Studia\AplikacjeInternetowe2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\SpringJpaApplication.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\config\AccessLogFilter.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\config\DataLoader.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\controller\ApiExceptionHandler.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\controller\WeatherController.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\dto\LocationDto.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\dto\WeatherDto.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\model\Location.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\model\WeatherData.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\repository\LocationRepo.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\repository\WeatherRepo.java
+C:\Users\ziomb\Desktop\Aplikacje_Internetowe_2\ai2_Spring_JPA\src\main\java\com\example\SpringJPA\SpringJpaApplication.java
